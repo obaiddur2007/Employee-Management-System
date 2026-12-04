@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - Reports</title>
+
+    <link rel="stylesheet" href="../css/admin-reports.css">
+
+</head>
+
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            EMS.
+        </div>
+
+        <div class="user-info">
+            <h3>Admin</h3>
+            <p>Admin Account</p>
+        </div>
+
+        <nav>
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="admin-employees.html">
+                Employees
+            </a>
+
+            <a href="admin-attendance.html">
+                Attendance
+            </a>
+
+            <a href="admin-leave-management.html">
+                Leave Management
+            </a>
+
+            <a href="admin-salary.html">
+                Salary
+            </a>
+
+            <a href="admin-department.html">
+                Department
+            </a>
+
+            <a href="admin-reports.html" class="active">
+                Reports
+            </a>
+
+            <a href="javascript:void(0);"
+               class="logout"
+               onclick="logout()">
+                Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <div class="page-heading">
+
+            <h2>Reports</h2>
+
+            <p>
+                View employee management reports.
+            </p>
+
+        </div>
+
+
+        <div class="reports-box">
+
+            <h3>Available Reports</h3>
+
+            <div class="report-grid">
+
+
+                <div class="report-card">
+
+                    <h4>Employee Report</h4>
+
+                    <p>
+                        View employee information and employee records.
+                    </p>
+
+                    <button type="button"
+                            data-page="admin-employees.html">
+                        View Report
+                    </button>
+
+                </div>
+
+
+                <div class="report-card">
+
+                    <h4>Attendance Report</h4>
+
+                    <p>
+                        View employee attendance records.
+                    </p>
+
+                    <button type="button"
+                            data-page="admin-attendance.html">
+                        View Report
+                    </button>
+
+                </div>
+
+
+                <div class="report-card">
+
+                    <h4>Leave Report</h4>
+
+                    <p>
+                        View employee leave records and status.
+                    </p>
+
+                    <button type="button"
+                            data-page="admin-leave-management.html">
+                        View Report
+                    </button>
+
+                </div>
+
+
+                <div class="report-card">
+
+                    <h4>Salary Report</h4>
+
+                    <p>
+                        View employee salary records and reports.
+                    </p>
+
+                    <button type="button"
+                            data-page="admin-salary.html">
+                        View Report
+                    </button>
+
+                </div>
+
+
+                <div class="report-card">
+
+                    <h4>Department Report</h4>
+
+                    <p>
+                        View department information and records.
+                    </p>
+
+                    <button type="button"
+                            data-page="admin-department.html">
+                        View Report
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="../js/admin-reports.js"></script>
+
+<script src="../js/logout.js"></script>
+
+</body>
+
+</html>

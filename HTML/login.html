@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System - Login</title>
+
+    <link rel="stylesheet"
+          href="../css/login.css">
+
+    <script src="../js/login.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <!-- Heading -->
+
+            <h1>Employee Management System</h1>
+
+            <p class="login-title">Login to Your Account</p>
+
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <!-- User Type -->
+
+                <div class="input-box">
+
+                    <label>User Type</label>
+
+                    <select id="userType" required>
+
+                        <option value="">
+                            Select User Type
+                        </option>
+
+                        <option value="admin">
+                            Admin
+                        </option>
+
+                        <option value="employee">
+                            Employee
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Username -->
+
+                <div class="input-box">
+
+                    <label>Username</label>
+
+                    <input type="text"
+                           id="username"
+                           placeholder="Enter Username"
+                           autocomplete="username"
+                           required>
+
+                </div>
+
+
+                <!-- Password -->
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <div class="password-box">
+
+                        <input type="password"
+                               id="password"
+                               placeholder="Enter Password"
+                               autocomplete="current-password"
+                               required>
+
+                        <button type="button"
+                                id="showPassword">
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Remember Me -->
+
+                <div class="remember-box">
+
+                    <label>
+
+                        <input type="checkbox"
+                               id="rememberMe">
+
+                        Remember Me
+
+                    </label>
+
+                </div>
+
+
+                <!-- Login Button -->
+
+                <button type="submit"
+                        class="login-btn">
+                    Login
+                </button>
+
+
+                <!-- Registration -->
+
+                <div class="register-link">
+
+                    <p>
+                        New Employee?
+                        <a href="registration.html">
+                            Register Here
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- Home -->
+
+                <div class="home-link">
+
+                    <a href="index.html">
+                        ← Back to Home
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
