@@ -1,0 +1,325 @@
+
+/* Basic Setup */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFFBEB;
+    color: #134E4A;
+}
+
+
+/* Dashboard */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px 18px;
+    background: #0F766E;
+    color: white;
+}
+
+
+/* Logo */
+
+.logo {
+    padding-left: 10px;
+    margin-bottom: 35px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* User Information */
+
+.user-info {
+    padding: 15px 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.user-info h3 {
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.user-info p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+
+/* Navigation */
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px 10px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #CCFBF1;
+    color: #134E4A;
+}
+
+
+/* Main Content */
+
+.main-content {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 55px 35px;
+}
+
+
+/* Page Heading */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h2 {
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+.page-heading p {
+    color: #6b7280;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* Profile Box */
+
+.profile-box {
+    width: 100%;
+    max-width: 1100px;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Section Heading */
+
+.profile-box h3 {
+    margin-top: 25px;
+    margin-bottom: 18px;
+    color: #0F766E;
+    font-size: 20px;
+}
+
+.profile-box h3:first-child {
+    margin-top: 0;
+}
+
+
+/* Form Row */
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+
+/* Input Box */
+
+.input-box {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Label */
+
+.input-box label {
+    display: block;
+    margin-bottom: 7px;
+    color: #134E4A;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* Input and Select */
+
+.input-box input,
+.input-box select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    background: white;
+    color: #374151;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Focus */
+
+.input-box input:focus,
+.input-box select:focus {
+    border-color: #0F766E;
+    box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.10);
+}
+
+
+/* Fixed Fields */
+
+.input-box input[readonly] {
+    background: #f3f4f6;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+
+/* Buttons */
+
+.button-area {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.save-button,
+.cancel-button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* Save Button */
+
+.save-button {
+    background: #0F766E;
+    color: white;
+}
+
+.save-button:hover {
+    background: #115E59;
+}
+
+
+/* Cancel Button */
+
+.cancel-button {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.cancel-button:hover {
+    background: #d1d5db;
+}
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        width: calc(100% - 210px);
+        margin-left: 210px;
+        padding: 35px 20px;
+    }
+
+    .form-row {
+        gap: 15px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+    .dashboard {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 30px 15px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .profile-box {
+        padding: 25px 20px;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 500px) {
+
+    .page-heading h2 {
+        font-size: 24px;
+    }
+
+    .profile-box {
+        padding: 20px 15px;
+    }
+
+    .button-area {
+        flex-direction: column;
+    }
+
+    .save-button,
+    .cancel-button {
+        width: 100%;
+    }
+
+}
