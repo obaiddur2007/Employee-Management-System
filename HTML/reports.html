@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports</title>
+
+    <link rel="stylesheet" href="../css/reports.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            EMS.
+        </div>
+
+        <div class="user-info">
+            <h3>Employee</h3>
+            <p>Employee Account</p>
+        </div>
+
+        <nav>
+            <a href="employee-dashboard.html">Dashboard</a>
+            <a href="employee-profile.html">Employee Profile</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="leave-management.html">Leave Management</a>
+            <a href="salary.html">Salary</a>
+            <a href="department.html">Department</a>
+            <a href="reports.html" class="active">Reports</a>
+
+            <a href="javascript:void(0);"
+               class="logout"
+               onclick="logout()">
+                Logout
+            </a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="page-heading">
+            <h2>Reports</h2>
+
+            <p>
+                View your attendance, leave and salary reports.
+            </p>
+        </div>
+
+
+        <!-- Report Types -->
+
+        <div class="report-box">
+
+            <h3>My Reports</h3>
+
+            <div class="report-list">
+
+                <div class="report-item">
+                    <h4>Attendance Report</h4>
+
+                    <p>
+                        View your attendance records.
+                    </p>
+
+                    <a href="attendance.html">
+                        View Report
+                    </a>
+                </div>
+
+
+                <div class="report-item">
+                    <h4>Leave Report</h4>
+
+                    <p>
+                        View your leave applications and status.
+                    </p>
+
+                    <a href="leave-management.html">
+                        View Report
+                    </a>
+                </div>
+
+
+                <div class="report-item">
+                    <h4>Salary Report</h4>
+
+                    <p>
+                        View your salary details and history.
+                    </p>
+
+                    <a href="salary.html">
+                        View Report
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="../js/logout.js"></script>
+<script src="../js/reports.js"></script>
+
+</body>
+</html>

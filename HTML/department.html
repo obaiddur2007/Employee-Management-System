@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Department Management</title>
+
+    <link rel="stylesheet" href="../css/department.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            EMS.
+        </div>
+
+        <div class="user-info">
+            <h3>Employee</h3>
+            <p>Employee Account</p>
+        </div>
+
+        <nav>
+            <a href="employee-dashboard.html">Dashboard</a>
+            <a href="employee-profile.html">Employee Profile</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="leave-management.html">Leave Management</a>
+            <a href="salary.html">Salary</a>
+            <a href="department.html" class="active">Department</a>
+            <a href="reports.html">Reports</a>
+
+            <a href="javascript:void(0);"
+               class="logout"
+               onclick="logout()">
+                Logout
+            </a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="page-heading">
+            <h2>Department Management</h2>
+
+            <p>
+                View department information and department list.
+            </p>
+        </div>
+
+
+        <!-- Department Information -->
+
+        <div class="department-box">
+
+            <h3>Department Information</h3>
+
+            <div class="department-details">
+
+                <div class="detail-item">
+                    <label>Department Name</label>
+                    <p id="employeeDepartment">--</p>
+                </div>
+
+                <div class="detail-item">
+                    <label>Department Head</label>
+                    <p id="departmentHead">--</p>
+                </div>
+
+            </div>
+
+            <div class="description-item">
+                <label>Department Description</label>
+                <p id="departmentDescription">--</p>
+            </div>
+
+        </div>
+
+
+        <!-- Department List -->
+
+        <div class="department-list">
+
+            <h3>Department List</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Department Name</th>
+                            <th>Department Head</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="departmentList">
+                        <tr>
+                            <td colspan="3">No department records available.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="../js/logout.js"></script>
+<script src="../js/department.js"></script>
+
+</body>
+</html>

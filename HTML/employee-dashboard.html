@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Dashboard</title>
+
+    <link rel="stylesheet"
+          href="../css/employee-dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            EMS.
+        </div>
+
+        <div class="employee-info">
+
+            <h3>Employee</h3>
+
+            <p>Employee Panel</p>
+
+        </div>
+
+        <nav>
+
+            <a href="employee-dashboard.html"
+               class="active">
+                Dashboard
+            </a>
+
+            <a href="employee-profile.html">
+                Employee Profile
+            </a>
+
+            <a href="attendance.html">
+                Attendance
+            </a>
+
+            <a href="leave-management.html">
+                Leave Management
+            </a>
+
+            <a href="salary.html">
+                Salary
+            </a>
+
+            <a href="department.html">
+                Department
+            </a>
+
+            <a href="reports.html">
+                Reports
+            </a>
+
+            <a href="javascript:void(0);"
+               class="logout"
+               onclick="logout()">
+                Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <p class="welcome">
+                    Welcome back, Employee
+                </p>
+
+                <h1>
+                    Employee Management System
+                </h1>
+
+            </div>
+
+
+            <div class="profile">
+
+                <strong>
+                    Employee
+                </strong>
+
+                <small>
+                    Employee Account
+                </small>
+
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard Section -->
+
+        <section class="dashboard-section">
+
+
+            <div class="section-heading">
+
+                <h2>
+                    Employee Dashboard
+                </h2>
+
+                <p>
+                    Access your employee information and management modules.
+                </p>
+
+            </div>
+
+
+            <!-- Module Cards -->
+
+            <div class="module-grid">
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Employee Profile
+                        </h3>
+
+                        <p>
+                            View and update your personal employee information.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='employee-profile.html'">
+                     Open Profile
+                    </button>
+
+                </div>
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Attendance
+                        </h3>
+
+                        <p>
+                            View your attendance records and attendance details.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='attendance.html'">
+                      view leave
+                    </button>
+
+                </div>
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Leave Management
+                        </h3>
+
+                        <p>
+                            Apply for leave and check your leave status.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='leave-management.html'">
+                     manage leave 
+                    </button>
+
+                </div>
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Salary
+                        </h3>
+
+                        <p>
+                            View your salary information and salary history.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='salary.html'">
+                      view salary
+                    </button>
+
+                </div>
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Department
+                        </h3>
+
+                        <p>
+                            View department information and department details.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='department.html'">
+                      view department
+                    </button>
+
+                </div>
+
+
+                <div class="module-card">
+
+                    <div>
+
+                        <h3>
+                            Reports
+                        </h3>
+
+                        <p>
+                            View your attendance, leave and salary reports.
+                        </p>
+
+                    </div>
+
+                    <button type="button" onclick="window.location.href='reports.html'">
+                      view reports
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- Information Section -->
+
+            <section class="info-section">
+
+
+                <div class="info-box">
+
+                    <h3>
+                        Employee Access
+                    </h3>
+
+                    <p>
+                        Employees can view their profile, attendance,
+                        salary, department and reports.
+                    </p>
+
+                </div>
+
+
+                <div class="info-box">
+
+                    <h3>
+                        Leave Management
+                    </h3>
+
+                    <p>
+                        Employees can apply for leave and check
+                        the status of their leave requests.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="../js/employee-dashboard.js"></script>
+
+<script src="../js/logout.js"></script>
+
+</body>
+
+</html>

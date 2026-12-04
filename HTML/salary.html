@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Management</title>
+
+    <link rel="stylesheet" href="../css/salary.css">
+    <script src="../js/salary.js" defer></script>
+    <script src="../js/logout.js" defer></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">EMS.</div>
+
+        <div class="user-info">
+            <h3 id="sidebarName">Employee</h3>
+            <p>Employee Account</p>
+        </div>
+
+        <nav>
+            <a href="employee-dashboard.html">Dashboard</a>
+            <a href="employee-profile.html">Employee Profile</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="leave-management.html">Leave Management</a>
+            <a href="salary.html" class="active">Salary</a>
+            <a href="department.html">Department</a>
+            <a href="reports.html">Reports</a>
+            <a href="#" class="logout" onclick="logout()">Logout</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="page-heading">
+            <h1>Salary Management</h1>
+            <p>View your salary records and monthly salary details.</p>
+        </header>
+
+        <!-- Salary Summary -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Salary Month</h3>
+                <p id="monthSummary">--</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Basic Salary</h3>
+                <p id="basicSummary">--</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Net Salary</h3>
+                <p id="netSummary">--</p>
+            </div>
+
+        </section>
+
+        <!-- Salary Records -->
+        <section class="salary-records">
+
+            <div class="section-heading">
+
+                <h2>Salary Records</h2>
+
+                <div class="month-filter">
+                    <label for="salaryMonth">Select Month</label>
+
+                    <input type="month" id="salaryMonth">
+
+                    <button type="button" id="resetButton">
+                        Reset
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Salary Table -->
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Salary Month</th>
+                            <th>Basic Salary (₹)</th>
+                            <th>Net Salary (₹)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="salaryHistory">
+                        <tr>
+                            <td colspan="3">No salary records available.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p id="salaryMessage" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
