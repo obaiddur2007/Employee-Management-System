@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - Leave Management</title>
+
+    <link rel="stylesheet" href="../css/admin-leave-management.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">EMS.</div>
+
+        <div class="user-info">
+            <h3>Admin</h3>
+            <p>Admin Account</p>
+        </div>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a>
+            <a href="admin-employees.html">Employees</a>
+            <a href="admin-attendance.html">Attendance</a>
+            <a href="admin-leave-management.html" class="active">Leave Management</a>
+            <a href="admin-salary.html">Salary</a>
+            <a href="admin-department.html">Department</a>
+            <a href="admin-reports.html">Reports</a>
+            <a href="javascript:void(0);" class="logout" onclick="logout()">Logout</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="page-heading">
+            <h2>Leave Management</h2>
+            <p>View and manage employee leave requests.</p>
+        </div>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <h3>Search Employee</h3>
+
+            <div class="search-area">
+
+                <input type="text"
+                       id="searchEmployee"
+                       placeholder="Enter Employee ID or Name">
+
+                <button type="button" id="searchButton">Search</button>
+
+                <button type="button" id="resetSearch">Reset</button>
+
+            </div>
+
+        </div>
+
+        <!-- Leave Requests -->
+
+        <div class="leave-box">
+
+            <h3>Leave Requests</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Employee Name</th>
+                            <th>Leave Type</th>
+                            <th>From Date</th>
+                            <th>To Date</th>
+                            <th>Reason</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="leaveTable">
+                        <tr>
+                            <td colspan="7">No leave requests available.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <!-- Leave Report -->
+
+        <div class="report-box">
+
+            <h3>Leave Report</h3>
+
+            <form id="reportForm">
+
+                <div class="form-row">
+
+                    <div class="input-box">
+                        <label for="reportEmployeeId">Employee ID</label>
+                        <input type="text"
+                               id="reportEmployeeId"
+                               placeholder="Enter Employee ID">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="reportFromDate">From Date</label>
+                        <input type="date"
+                               id="reportFromDate"
+                               max="2026-12-31">
+                    </div>
+
+                    <div class="input-box">
+                        <label for="reportToDate">To Date</label>
+                        <input type="date"
+                               id="reportToDate"
+                               max="2026-12-31">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="report-button">
+                    Generate Report
+                </button>
+
+            </form>
+
+            <!-- Report Result -->
+
+            <div id="reportResult" class="report-result">
+
+                <h3>Generated Leave Report</h3>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Employee Name</th>
+                                <th>Leave Type</th>
+                                <th>From Date</th>
+                                <th>To Date</th>
+                                <th>Decision</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="reportTable"></tbody>
+
+                    </table>
+
+                </div>
+
+                <button type="button"
+                        id="printReport"
+                        class="report-button">
+                    Print Report
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/admin-leave-management.js"></script>
+<script src="../js/logout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance Management</title>
+
+    <link rel="stylesheet" href="../css/attendance.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            EMS.
+        </div>
+
+        <div class="user-info">
+
+            <h3>Employee</h3>
+            <p>Employee Account</p>
+
+        </div>
+
+        <nav>
+
+            <a href="employee-dashboard.html">Dashboard</a>
+
+            <a href="employee-profile.html">Employee Profile</a>
+
+            <a href="attendance.html" class="active">Attendance</a>
+
+            <a href="leave-management.html">Leave Management</a>
+
+            <a href="salary.html">Salary</a>
+
+            <a href="department.html">Department</a>
+
+            <a href="reports.html">Reports</a>
+
+            <a href="javascript:void(0);"
+               class="logout"
+               onclick="logout()">
+                Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="page-heading">
+
+            <h2>Attendance Management</h2>
+
+            <p>
+                View your attendance records and monthly attendance.
+            </p>
+
+        </div>
+
+        <!-- Attendance Records -->
+
+        <div class="attendance-box">
+
+            <div class="section-heading">
+
+                <h3>Attendance Records</h3>
+
+                <div class="month-filter">
+
+                    <label for="month">Select Month</label>
+
+                    <input type="month" id="month">
+
+                </div>
+
+            </div>
+
+            <!-- Attendance Table -->
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Date</th>
+                            <th>Status</th>
+                            <th>In Time</th>
+                            <th>Out Time</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="attendanceTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                No attendance records available.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="../js/attendance.js"></script>
+<script src="../js/logout.js"></script>
+
+</body>
+</html>
